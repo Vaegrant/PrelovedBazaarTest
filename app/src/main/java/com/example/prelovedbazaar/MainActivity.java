@@ -44,6 +44,10 @@ public class MainActivity extends AppCompatActivity {
             }
             return true;
         });
+
+        if (savedInstanceState == null) {
+            binding.bottomNavigation.setSelectedItemId(R.id.search);
+        }
     }
 
     public static void replaceFragment(FragmentManager fragmentManager, Fragment fragment) {
