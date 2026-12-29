@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "578739267140",
+    "project_id": "prelovedbazaar",
+    "storage_bucket": "prelovedbazaar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:578739267140:android:d959255dbbe3731e187e11",
+        "android_client_info": {
+          "package_name": "com.example.prelovedbazaar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwUErctBAB71Xvi3zMnWYG4nJ95dQhCHA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
